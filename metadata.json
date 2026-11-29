@@ -1,0 +1,6 @@
+{
+  "name": "Konversi Bilangan — MPI STEM Informatika SMP",
+  "description": "Media Pembelajaran Interaktif STEM berbahasa Indonesia untuk materi Konversi Bilangan (Desimal, Biner, Oktal, dan Heksadesimal) kelas SMP.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
